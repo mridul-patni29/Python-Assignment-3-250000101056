@@ -1,0 +1,6 @@
+print("Line1\nLine2")
+print("Name\tAge\tCity")
+print("Amit\t20\tDelhi")
+print("Backslash: \\")
+print("Single quote: \' and double quote: \"")
+print("Bell/Backspace example: abc\bd")
